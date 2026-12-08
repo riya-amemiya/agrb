@@ -18,7 +18,11 @@ merge_protections:
   - name: Maintainer review
     if:
       - author != riya-amemiya
-      - author != dependabot[bot]
+      - or:
+          - author != dependabot[bot]
+          - "#commits-unverified > 0"
+          - commits[*].email_author ~= ^(?!(49699333\+dependabot\[bot\]|37929162\+mergify\[bot\])@users\.noreply\.github\.com$)
+          - commits[*].email_committer ~= ^(?!noreply@github\.com$)
     success_conditions:
       - approved-reviews-by = riya-amemiya
 
