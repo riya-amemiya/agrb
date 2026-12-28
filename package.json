@@ -43,7 +43,7 @@
 		"ink-spinner": "5.0.0",
 		"react": "19.3.1",
 		"simple-git": "4.3.0",
-		"umt": "5.3.1"
+		"umt": "6.0.0"
 	},
 	"overrides": {
 		"react": "19.3.1",
@@ -54,18 +54,18 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@sindresorhus/tsconfig": "9.0.0",
-		"@types/bun": "1.4.5",
+		"@types/bun": "1.5.0",
 		"@types/react": "19.3.4",
-		"@typescript-eslint/eslint-plugin": "8.76.0",
-		"@typescript-eslint/parser": "8.76.0",
+		"@typescript-eslint/eslint-plugin": "8.77.0",
+		"@typescript-eslint/parser": "8.77.0",
 		"chalk": "6.0.1",
 		"eslint": "10.17.0",
 		"eslint-plugin-unicorn": "81.0.2",
 		"ink-testing-library": "4.0.0",
-		"oxfmt": "0.83.0",
-		"oxlint": "1.98.0",
+		"oxfmt": "0.84.0",
+		"oxlint": "1.99.0",
 		"ts-node": "10.9.2",
 		"typescript": "7.1.2",
-		"vite": "8.4.4"
+		"vite": "8.4.6"
 	}
 }
